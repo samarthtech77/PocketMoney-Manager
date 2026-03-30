@@ -1,0 +1,12 @@
+# Ignore compiled Java classes so they don't clutter up GitHub
+*.class
+
+# Ignore our local expenses file so fake or sensitive data isn't uploaded!
+expenses.txt
+
+# Typical OS and Editor junk files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+bin/
